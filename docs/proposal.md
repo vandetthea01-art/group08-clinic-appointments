@@ -53,11 +53,12 @@ Technologies we will use (from our class stack):
 
 | Part | Technology |
 | :--- | :--- |
-| **Front-end** | HTML, CSS, JavaScript (ES6+), DOM, `fetch`, `async/await` |
+| **Front-end** | HTML5, CSS3, JavaScript (ES6+), DOM, `fetch`, `async/await` |
 | **Back-end API** | Node.js + Express (REST API: GET, POST, PUT, DELETE) |
-| **Database** | PostgreSQL |
+| **Database** | PostgreSQL (`schema.sql`, `seed.sql`) |
 | **API testing** | Postman |
-| **Teamwork & DevOps** | GitHub repo, GitHub Projects board, and shared repo/deployment setup |
+| **Teamwork** | GitHub repository, GitHub Projects board, issues & pull requests |
+| **DevOps** | Folder structure, `.env` & `.gitignore`, `package.json` scripts & local/deployment setup |
 
 Options we compared:
 
