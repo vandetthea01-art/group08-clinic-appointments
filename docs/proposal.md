@@ -58,7 +58,7 @@ Technologies we will use (from our class stack):
 | **Database** | PostgreSQL (`schema.sql`, `seed.sql`) |
 | **API testing** | Postman |
 | **Teamwork** | GitHub repository, GitHub Projects board, issues & pull requests |
-| **DevOps** | Folder structure, `.env` & `.gitignore`, `package.json` scripts & local/deployment setup |
+| **DevOps** | AWS server with a domain and subdomain|
 
 Options we compared:
 
