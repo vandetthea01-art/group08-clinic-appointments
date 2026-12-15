@@ -1,10 +1,10 @@
-# Clinic Appointment Booking System — Project Proposal
+# ClinicEase — Clinic Appointment Booking System Proposal
 
 ## Cover Information
 
 | Item | Details |
 | :--- | :--- |
-| **Project title** | Clinic Appointment Booking System |
+| **Project title** | ClinicEase — Clinic Appointment Booking System |
 | **Class** | WEP & SNAC Generation 2027 |
 | **Group** | Group 08 (`vandetteda01-art/group08-clinic-appointments`) |
 | **Members and roles** | Vandet Thea (Team Lead & DevOps support), Sreyping Taing (`sreypintaing-droid` — Back-end & PostgreSQL/API), Sreynich San (`lucky8578nich-rgb` — Front-end UI) |
@@ -16,7 +16,7 @@ When people need to see a doctor or visit a clinic, booking a time often happens
 
 To see what real people face, we ran a short Google Form survey and got 14 responses on 14–15 December 2026. We asked how they book now, what problems happen, and what helps on a booking site.
 
-This proposal explains the problem we found, our goals for the project, the web app we plan to build, how our three-person team splits the work across W52, W53, and W1, and the main risks we watch out for.
+This proposal explains the problem we found, our goals for the project, the ClinicEase web app we plan to build, how our three-person team splits the work across W52, W53, and W1, and the main risks we watch out for.
 
 ## 2. Problem statement
 Patients who book clinic visits without seeing open time slots clearly often wait too long and face overlapping or unclear appointment times. Because open slots and booking status are hard to check before booking, patients and clinic staff spend extra time sorting out schedules.
@@ -31,7 +31,7 @@ Evidence from our 14 survey responses:
 Patients waste time going back and forth or waiting without clear answers, while clinic staff have to answer repeated messages and fix conflicting times.
 
 ## 3. Objectives
-By the final presentation in W1, our Clinic Appointment Booking System will reach these goals:
+By the final presentation in W1, ClinicEase will reach these goals:
 
 | Objective | How we will check it at the demo |
 | :--- | :--- |
@@ -41,12 +41,12 @@ By the final presentation in W1, our Clinic Appointment Booking System will reac
 | The website works well on a phone screen | Open or resize to a phone screen and test booking |
 
 ## 4. Proposed solution
-Our project is a web app for booking clinic appointments. Patients use it—mostly on phones (64.3% phone, 21.4% multiple devices, 14.3% computer)—to check free slots and book a visit, while clinic staff use it to keep bookings clear.
+ClinicEase is a web app for booking clinic appointments. Patients use it—mostly on phones (64.3% phone, 21.4% multiple devices, 14.3% computer)—to check free slots and book a visit, while clinic staff use it to keep bookings clear.
 
-How it works:
-1. A patient opens the web app and sees dates, fixed time slots (like every 30 minutes, liked by 78.6%), and open slots (57.1%) or doctor/service info (42.9%).
+How ClinicEase works:
+1. A patient opens ClinicEase and sees dates, fixed time slots (like every 30 minutes, liked by 78.6%), and open slots (57.1%) or doctor/service info (42.9%).
 2. The patient picks an open slot and fills in their booking details.
-3. The system checks the slot and marks booked times as Full or Booked (78.6% wanted conflict prevention) so another person cannot take the same slot.
+3. ClinicEase checks the slot and marks booked times as Full or Booked (78.6% wanted conflict prevention) so another person cannot take the same slot.
 4. After booking, the patient can check their booking status, reschedule or cancel early (50% liked at least 2–3 hours ahead, 35.7% at least 24 hours ahead), and get reminders/notifications (57.1%).
 
 Technologies we will use (from our class stack):
@@ -65,9 +65,9 @@ Options we compared:
 | :--- | :--- | :--- |
 | **A. Book by Telegram/Messenger or phone** | Free and easy to use; no coding needed | Unclear open slots (85.7%), double-booking (50%), manual replies |
 | **B. Buy existing clinic software** | Ready right away | Costs money or is too big for our small scope; less fit for our class stack |
-| **C. Build our own web booking app (our choice)** | Shows open slots, blocks double-booking, works on mobile, fits our class stack | Takes time to build and connect front-end, API, and PostgreSQL |
+| **C. Build ClinicEase web booking app (our choice)** | Shows open slots, blocks double-booking, works on mobile, fits our class stack | Takes time to build and connect front-end, API, and PostgreSQL |
 
-We picked Option C because it solves unclear open slots, double-booking, and mobile use from our survey while letting us practice JavaScript, a REST API, PostgreSQL, and teamwork on GitHub.
+We picked Option C (ClinicEase) because it solves unclear open slots, double-booking, and mobile use from our survey while letting us practice JavaScript, a REST API, PostgreSQL, and teamwork on GitHub.
 
 ## 5. Team roles and timeline
 
@@ -100,12 +100,11 @@ Timeline:
 | Live demo has a problem on presentation day | Low | Test on the presentation laptop before class and keep a backup video |
 
 ## 7. Conclusion
-Our Clinic Appointment Booking System helps reduce waiting and double-booking caused by unclear open slots, by showing free times, blocking overlapping bookings, and letting users manage appointments on a mobile-friendly web app.
+ClinicEase helps reduce waiting and double-booking caused by unclear open slots, by showing free times, blocking overlapping bookings, and letting users manage appointments on a mobile-friendly web app.
 
-What this helps with:
+What ClinicEase helps with:
 - Patients see open slots before booking and avoid wasted trips or double-booked times.
 - Clinic staff keep bookings in one clear place instead of scattered chat messages.
 - Our team gets hands-on practice with JavaScript, Node.js + Express, PostgreSQL, Postman, and GitHub teamwork.
 
-Building this focused web app gives us a clear project we can demo in W1 and explain easily in our own words.
-```[cite: 9, 10, 11, 12, 13]
+Building ClinicEase gives us a clear project we can demo in W1 and explain easily in our own words.
