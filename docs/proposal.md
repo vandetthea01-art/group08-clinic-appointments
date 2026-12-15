@@ -5,7 +5,7 @@
 | Item | Details |
 | :--- | :--- |
 | **Project title** | ClinicEase — Clinic Appointment Booking System |
-| **Class** | WEP & SNAC Generation 2027 |
+| **Class** | WEP​ A Generation 2027 |
 | **Group** | Group 08 (`vandetteda01-art/group08-clinic-appointments`) |
 | **Members and roles** | Vandet Thea (Team Lead & DevOps support), Sreyping Taing (`sreypintaing-droid` — Back-end & PostgreSQL/API), Sreynich San (`lucky8578nich-rgb` — Front-end UI) |
 | **Follow-up teacher** | HUT Sreypov |
