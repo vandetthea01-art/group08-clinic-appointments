@@ -77,8 +77,8 @@ Team roles (3 members covering Team Lead, Back-end, Front-end, and DevOps):
 | Member | Role | Main responsibilities |
 | :--- | :--- | :--- |
 | **Vandet Thea** | Team Lead & DevOps support | Survey summary (`#1`), `docs/proposal.md` (`#2`), GitHub board & team coordination, repo/deployment help |
-| **Sreyping Taing** (`sreypintaing-droid`) | Back-end & PostgreSQL | PostgreSQL tables, slot conflict check, Node.js + Express REST API (`#3`) |
-| **Sreynich San** (`lucky8578nich-rgb`) | Front-end UI | Booking page UI, slot picker, mobile layout, booking status view & API `fetch` (`#4`) |
+| **Sreyping Taing** | Back-end & PostgreSQL | PostgreSQL tables, slot conflict check, Node.js + Express REST API (`#3`) |
+| **Sreynich San** | Front-end UI | Booking page UI, slot picker, mobile layout, booking status view & API `fetch` (`#4`) |
 
 Everyone helps write code or docs, pushes commits to GitHub, and helps with basic setup/deployment when needed.
 
