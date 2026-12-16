@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ClinicEase clinic appointment booking demo" />
+  <title>ClinicEase | Easy Booking, Better Healthcare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topline"><span>●</span> Student project demo · Not a real medical service</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ClinicEase home"><span class="brand-mark">+</span><span>Clinic<span>Ease</span><small>CARE MADE SIMPLE</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#doctors" class="nav-link">Doctors</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#dashboard" class="nav-link">Dashboard</a>
+      <button class="btn btn-outline btn-small" data-open="login">Log in</button>
+      <button class="btn btn-primary btn-small" data-open="register">Create account</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR HEALTH, ON YOUR SCHEDULE</div>
+        <h1>Healthcare that fits <em>your life.</em></h1>
+        <p class="hero-lead">Book clinic appointments in a few simple steps. Find a doctor, choose a time that works for you, and keep every visit organized.</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary btn-large" data-open="booking">Book an appointment <span>→</span></button>
+          <a class="text-link" href="#how-it-works">See how it works <span>↗</span></a>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><b>J</b><b>M</b><b>S</b></div><span><strong>Simple and convenient</strong><br>Appointment booking demo</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="art-blob"></div>
+        <div class="doctor-card">
+          <div class="doctor-photo">👩🏻‍⚕️</div>
+          <div><strong>Dr. Sarah Johnson</strong><span>General Physician</span><small class="available"><i></i> Available today</small></div>
+          <span class="card-arrow">↗</span>
+        </div>
+        <div class="calendar-card">
+          <div class="calendar-head"><span>Upcoming visit</span><span class="calendar-icon">▦</span></div>
+          <div class="calendar-date"><strong>18</strong><span>DEC<br>2026</span></div>
+          <div class="calendar-line"></div>
+          <div class="calendar-bottom"><span>09:30 AM</span><span class="confirmed">● Confirmed</span></div>
+        </div>
+        <div class="floating-plus">+</div>
+      </div>
+    </section>
+
+    <section class="trust-strip"><div><strong>01</strong><span>Choose your doctor</span></div><div><strong>02</strong><span>Pick a time</span></div><div><strong>03</strong><span>Confirm your visit</span></div><div><strong>04</strong><span>Manage appointments</span></div></section>
+
+    <section class="section services-section" id="about">
+      <div class="section-heading"><div><div class="eyebrow">CARE FOR EVERY DAY</div><h2>Healthcare, made <em>easier.</em></h2></div><p>ClinicEase brings the essential steps of clinic appointment booking together in one clear place.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon mint">✚</div><h3>General Checkup</h3><p>Routine health consultations and wellness checks.</p><a href="#doctors">Explore service ↗</a></article>
+        <article class="service-card"><div class="service-icon peach">♡</div><h3>Heart Care</h3><p>Consultation for heart health and cardiovascular care.</p><a href="#doctors">Explore service ↗</a></article>
+        <article class="service-card"><div class="service-icon lilac">☼</div><h3>Dental Care</h3><p>Basic dental consultations and oral health checks.</p><a href="#doctors">Explore service ↗</a></article>
+        <article class="service-card"><div class="service-icon blue">✿</div><h3>Family Medicine</h3><p>Care and guidance for patients of different ages.</p><a href="#doctors">Explore service ↗</a></article>
+      </div>
+    </section>
+
+    <section class="section doctors-section" id="doctors">
+      <div class="section-heading"><div><div class="eyebrow">MEET OUR TEAM</div><h2>Find the right <em>doctor.</em></h2></div><p>Sample doctor profiles for the ClinicEase student project demo.</p></div>
+      <div class="doctor-grid" id="doctorGrid"></div>
+    </section>
+
+    <section class="how-section" id="how-it-works"><div class="section narrow"><div class="eyebrow">A SIMPLE PROCESS</div><h2>Your appointment in <em>three steps.</em></h2><div class="steps"><div><b>1</b><h3>Choose a doctor</h3><p>Browse sample doctors and select a service.</p></div><div><b>2</b><h3>Select a time</h3><p>Pick a date and an available appointment slot.</p></div><div><b>3</b><h3>Confirm booking</h3><p>Submit your details and view your booking status.</p></div></div></div></section>
+
+    <section class="section dashboard-section" id="dashboard">
+      <div class="section-heading"><div><div class="eyebrow">YOUR PERSONAL SPACE</div><h2>Appointment <em>overview.</em></h2></div><button class="btn btn-primary" data-open="booking">+ New appointment</button></div>
+      <div class="stats-grid"><div class="stat-card"><span>Total appointments</span><strong id="totalCount">0</strong><small>All your bookings</small></div><div class="stat-card"><span>Upcoming</span><strong id="upcomingCount">0</strong><small>Waiting for your visit</small></div><div class="stat-card"><span>Completed</span><strong id="completedCount">0</strong><small>Visits completed</small></div><div class="stat-card"><span>Cancelled</span><strong id="cancelledCount">0</strong><small>Cancelled bookings</small></div></div>
+      <div class="table-card"><div class="table-title"><div><h3>My appointments</h3><p>Review and manage your bookings on this device.</p></div><button class="btn btn-outline btn-small" id="refreshBtn">↻ Refresh</button></div><div class="table-wrap"><table><thead><tr><th>Doctor</th><th>Service</th><th>Date & time</th><th>Status</th><th>Action</th></tr></thead><tbody id="appointmentRows"><tr><td colspan="5" class="empty-state">No appointments yet. Book your first visit to see it here.</td></tr></tbody></table></div></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div><div class="eyebrow">WE'RE HERE TO HELP</div><h2>Make your next step <em>a healthier one.</em></h2><p>ClinicEase is a student project prototype. Contact details below are sample information.</p></div><a class="btn btn-light" href="mailto:hello@clinicease.demo">Contact the demo team ↗</a></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">+</span><span>Clinic<span>Ease</span><small>CARE MADE SIMPLE</small></span></a><p>© 2026 ClinicEase Student Project. Demo only — not a real clinic.</p><a href="#home">Back to top ↑</a></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
